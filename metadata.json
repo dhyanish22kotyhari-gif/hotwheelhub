@@ -1,0 +1,6 @@
+{
+  "name": "HotWheels Hub",
+  "description": "Premium e-commerce platform for die-cast collectors, limited editions, track sets, and custom cars with an interactive garage tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
